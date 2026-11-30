@@ -6,5 +6,5 @@ A collection of projects focused on business understanding, data analysis, and t
 
 | Project | Focus | Tools |
 |---|---|---|
-| [Retail Sales & Customer Intelligence](projects/retail-sales-customer-intelligence/) | Sales performance, customer and product analysis | SQL Server, Power BI |
+| [Retail Sales & Customer Intelligence](projects/retail-sales-customer-intelligence/) | Sales performance, customer and product analysis | SQL Server, Power BI, Advanced Excel |
 
