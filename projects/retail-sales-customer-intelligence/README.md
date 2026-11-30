@@ -13,7 +13,7 @@ An end-to-end retail sales analytics project using SQL Server and Power BI.
 
 - Microsoft SQL Server and SQL Server Management Studio (SSMS)
 - Power BI Desktop
-- DAX
+- Advanced Excel
 
 ## Data model
 
